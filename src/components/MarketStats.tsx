@@ -36,7 +36,7 @@ function StatBlock({
 }) {
   return (
     <div className="ms-block">
-      <h2 className="ms-title">{title}</h2>
+      <span className="ms-title">{title}</span>
       <p className="ms-subtitle">last {days} days</p>
       <div className="ms-values">
         <div className="ms-value ms-value--new">
